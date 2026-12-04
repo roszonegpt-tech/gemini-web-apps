@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Driftboard — A quiet canvas for all your AI agents</title>
+  <meta name="description" content="Driftboard puts every AI agent, note and project on one calm canvas. Your files stay on your machine.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="promo" id="promo">
+    <span>🎉 Early-bird: <strong>Pro is 40% off</strong> for the first 1,000 builders</span>
+    <a href="#pricing">Claim it →</a>
+    <button class="promo-close" aria-label="Dismiss" id="promoClose">×</button>
+  </div>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top">
+      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="4" fill="var(--accent)"/><rect x="18" y="2" width="12" height="12" rx="6" fill="var(--ink)"/><rect x="2" y="18" width="12" height="12" rx="6" fill="var(--ink)" opacity=".25"/><rect x="18" y="18" width="12" height="12" rx="4" fill="var(--accent)" opacity=".55"/></svg>
+      <span>driftboard</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#why">Why Driftboard</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-dark" href="#download">Download</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">A quiet place to make things</p>
+      <h1>Every agent.<br><em>One canvas.</em> All yours.</h1>
+      <p class="sub">Run your AI coding agents side by side on an endless, calm canvas. Notes, terminals and chats live next to each other — and your files never leave your folder.</p>
+      <div class="hero-cta" id="download">
+        <a class="btn btn-accent btn-lg" href="#" data-dl><span>Download for&nbsp;<span id="osName">your computer</span></span></a>
+        <p class="os-links">Also on <a href="#" data-os="Windows">Windows</a> · <a href="#" data-os="macOS">macOS</a> · <a href="#" data-os="Linux">Linux</a></p>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CANVAS DEMO -->
+    <section class="demo-wrap" aria-label="Interactive product preview">
+      <div class="app-window">
+        <div class="titlebar"><i></i><i></i><i></i><span>Driftboard — Studio</span></div>
+        <div class="app-body">
+          <aside class="sidebar">
+            <p class="side-label">Workspace</p>
+            <a class="active">◎ Canvas</a><a>▤ Projects</a><a>❏ Files</a><a>✦ Plugins</a>
+            <p class="side-label">Projects</p>
+            <a>● landing-page</a><a>● api-server</a><a>● mobile-app</a>
+          </aside>
+          <div class="canvas" id="canvas">
+            <div class="canvas-inner" id="canvasInner"></div>
+            <div class="canvas-hint">Drag cards · drag the background to pan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS STRIP -->
+    <section class="reviews-strip">
+      <div class="marquee" id="marquee"></div>
+    </section>
+
+    <!-- WHY -->
+    <section class="section" id="why">
+      <p class="kicker"><span>01</span> Why Driftboard</p>
+      <h2>Your agents got smarter.<br>Your windows didn't.</h2>
+      <p class="lead">Juggling five terminals and three chat tabs isn't a workflow. Driftboard gives every agent its own card on a shared canvas, so you can see what's running, what's done, and what needs you.</p>
+      <div class="features" id="features"></div>
+    </section>
+
+    <!-- HOW -->
+    <section class="section alt" id="how">
+      <p class="kicker"><span>02</span> How it works</p>
+      <h2>Built for builders.<br>Friendly to everyone.</h2>
+      <div class="steps">
+        <div class="step"><span class="step-n">01</span><h3>Install</h3><p>Free on Windows, macOS and Linux.</p><small>About two minutes</small></div>
+        <div class="step"><span class="step-n">02</span><h3>Connect</h3><p>Sign in with the AI accounts you already pay for.</p><small>No new subscriptions</small></div>
+        <div class="step"><span class="step-n">03</span><h3>Ask</h3><p>Describe what you want. Watch the cards get to work.</p><small>That's the whole thing</small></div>
+      </div>
+    </section>
+
+    <!-- BYO AI -->
+    <section class="section" id="byo">
+      <p class="kicker"><span>03</span> Bring your own AI</p>
+      <h2>Use the models you already have.</h2>
+      <p class="lead">Plug in cloud agents or run local models. Switch per card, mix them in one project, and never be locked to a single vendor.</p>
+      <div class="chips">
+        <span>Claude Code</span><span>Codex</span><span>Gemini CLI</span><span>GitHub Copilot</span><span>OpenRouter</span><span>Ollama</span><span>LM Studio</span><span>Any CLI agent</span>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section alt" id="pricing">
+      <p class="kicker"><span>04</span> Pricing</p>
+      <h2>Free to start. Fair when you grow.</h2>
+      <div class="billing-toggle">
+        <button class="active" data-billing="monthly">Monthly</button>
+        <button data-billing="yearly">Yearly <em>−20%</em></button>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <p class="price"><strong>$0</strong> forever</p>
+          <ul><li>Every canvas &amp; every AI</li><li>3 agents running at once</li><li>2 linked project folders</li><li>Community support</li></ul>
+          <a class="btn btn-ghost" href="#download">Download</a>
+        </div>
+        <div class="plan plan-pro">
+          <span class="badge">Most popular</span>
+          <h3>Pro</h3>
+          <p class="price"><strong id="proPrice">$8</strong> <span id="proPer">/ month</span></p>
+          <ul><li>Unlimited agents &amp; projects</li><li>Automation flows</li><li>Remote access from your phone</li><li>Pro plugins &amp; priority support</li></ul>
+          <a class="btn btn-accent" href="#download">Go Pro</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="section" id="community">
+      <p class="kicker"><span>05</span> Community</p>
+      <h2>Shaped by the people who use it.</h2>
+      <div class="wall" id="wall"></div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section alt" id="faq">
+      <p class="kicker"><span>06</span> FAQ</p>
+      <h2>Questions, answered.</h2>
+      <div class="faq" id="faqList"></div>
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="closing">
+      <h2>Make the workspace<br><em>fit the way you build.</em></h2>
+      <a class="btn btn-accent btn-lg" href="#download">Download Driftboard</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top"><span>driftboard</span></a>
+        <p>Free on Windows, macOS and Linux.</p>
+      </div>
+      <div><h4>Product</h4><a href="#why">Features</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="#">Changelog</a><a href="#">Roadmap</a></div>
+      <div><h4>Resources</h4><a href="#">Docs</a><a href="#">Guides</a><a href="#">Plugin SDK</a><a href="#">Status</a></div>
+      <div><h4>Company</h4><a href="#">About</a><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Contact</a></div>
+    </div>
+    <p class="copy">© <span id="year"></span> Driftboard. A demo landing page.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
